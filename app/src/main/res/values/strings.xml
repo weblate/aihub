@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="action_apply">Dick</string>
+    <plurals name="action_apply">
+        <item quantity="one">Apply</item>
+    </plurals>
     <string name="action_back">Back</string>
     <string name="action_cancel">Cancel</string>
     <string name="action_clear">Clear</string>
